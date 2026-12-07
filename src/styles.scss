@@ -16,3 +16,9 @@
 @import "./sass/sections/contact";
 @import "./sass/sections/hero";
 @import "./sass/sections/projects";
+
+.hero-subtitle {
+  display: inline-block;
+  font-size: 2.0rem;
+  line-height: 1.5;
+}
