@@ -1,0 +1,27 @@
+Project 4: Randomized Maze
+
+Execution Instructions:
+    In order to execute this program type in the command make run. Then proceed to type
+    in a desired height and width for the program. For example 10 10
+    Then click the enter key. After this a beautiful pink maze will appear before you in
+    just a short amount of time.
+
+Build of Project 4:
+    This project is separated into three different folders.
+
+    The first is the Controller folder. This folder holds the main file 
+    which handles all of the user interaction specifically the user declaring 
+    the desired width and height of their maze and then proceeds to call the sdl
+    function that I created that deals with the visualization of this project.
+
+    The next folder is the View folder. This folder holds all of the functions that handle
+    the operation of the SDL window as well as the animation of the maze. Specifically,
+    the functions in this folder handle the animation, event loop, and proper updates on the
+    visualizations so that the user can see the creation of the randomized maze. The logic functions
+    are called on throughout the visual functions in order to portray the createion of a
+    randomized maze
+
+    Finally, the last folder is the Model folder. This folder holds all of the logic functions
+    that handle things, such as removing walls, selecting the correct walls to remove, and
+    the math behind the animation of the border and the maze itself. Thse functions are called throughout
+    the View folder in order to make the desired animation a reality.
