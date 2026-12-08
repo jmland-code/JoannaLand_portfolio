@@ -1,27 +1,52 @@
-Project 4: Randomized Maze
+# Randomized Maze & Path Finder
 
-Execution Instructions:
-    In order to execute this program type in the command make run. Then proceed to type
-    in a desired height and width for the program. For example 10 10
-    Then click the enter key. After this a beautiful pink maze will appear before you in
-    just a short amount of time.
+## Environment & Setup
 
-Build of Project 4:
-    This project is separated into three different folders.
+This project was developed and executed using **Ubuntu**. To run the program, you must first locate the project folder on your local computer.
 
-    The first is the Controller folder. This folder holds the main file 
-    which handles all of the user interaction specifically the user declaring 
-    the desired width and height of their maze and then proceeds to call the sdl
-    function that I created that deals with the visualization of this project.
+1. Open your Ubuntu terminal.
+2. Navigate to the directory where you saved the Maze Project using the `cd` command.
+3. If you are unsure where the project is stored, locate the folder using your computer's file manager and open a terminal in that directory.
+4. Once inside the project directory, follow the execution instructions below.
 
-    The next folder is the View folder. This folder holds all of the functions that handle
-    the operation of the SDL window as well as the animation of the maze. Specifically,
-    the functions in this folder handle the animation, event loop, and proper updates on the
-    visualizations so that the user can see the creation of the randomized maze. The logic functions
-    are called on throughout the visual functions in order to portray the createion of a
-    randomized maze
+**Example:**
+```bash
+cd /path/to/your/Maze-Project
+```
+Replace the example path with the actual location of your project folder.
 
-    Finally, the last folder is the Model folder. This folder holds all of the logic functions
-    that handle things, such as removing walls, selecting the correct walls to remove, and
-    the math behind the animation of the border and the maze itself. Thse functions are called throughout
-    the View folder in order to make the desired animation a reality.
+## Execution Instructions
+
+Once you have navigated to the project directory, execute the program by typing:
+
+```bash
+make run
+```
+
+The program will then prompt you to enter your desired maze height and width. For example:
+
+```text
+10 10
+```
+
+After entering your desired dimensions, press **Enter**. A beautiful pink randomized maze will appear on your screen after a short amount of time!
+
+## Build of Maze Project
+
+This project is organized into three main folders: Controller, View, and Model. Each folder is responsible for a different part of the program's functionality.
+
+### 1. Controller Folder
+
+The Controller folder contains the main file responsible for handling user interaction. This includes allowing the user to specify the desired height and width of the maze. Once the dimensions are entered, the Controller calls the SDL functions responsible for visualizing the project.
+
+### 2. View Folder
+
+The View folder contains the functions responsible for operating the SDL window and animating the maze. Specifically, these functions handle the animation, event loop, and necessary updates to the visualization so that the user can watch the randomized maze being created.
+
+The logic functions from the Model folder are called throughout the visualization process to display the creation of the maze.
+
+### 3. Model Folder
+
+The Model folder contains the logic functions responsible for generating the maze. These functions handle tasks such as removing walls, selecting which walls should be removed, and performing the calculations needed for the maze and its animation.
+
+The functions in the Model folder are called by the View folder to bring the maze generation and animation to life.
